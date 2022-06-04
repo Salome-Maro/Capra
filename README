@@ -14,4 +14,5 @@ Please note the following:
 4. The file 'issue.tex' is a filled template for issue matrix. Do not edit
     it, instead copy it to where you want to create an issue matrix.
 
-
+5. The file 'build.sh' is a shell script that can be used to build the
+    report (assuming you are working in a Linux-like environment)
