@@ -1,0 +1,7 @@
+*.log
+*.xml
+*.out
+*.aux
+*.bcf
+*.toc
+*.pdf

@@ -1,0 +1,187 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Sullivan Business Report
+% LaTeX Template
+% Version 1.0 (May 5, 2022)
+%
+% This template originates from:
+% https://www.LaTeXTemplates.com
+%
+% Author:
+% Vel (vel@latextemplates.com)
+%
+% License:
+% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+%
+
+\documentclass[a4paper,14pt]{CSSullivanBusinessReport}
+
+\addbibresource{ppra_bpr.bib} 
+
+
+
+\reporttitle{Public Procurement Business Processes}  
+
+\reportsubtitle{Public Procurement Regulatory Authority\\ P. O. Box 2685\\ Dodoma}
+
+\reportauthors{Chief Executive Officer\\ Public Procurement Regulatory Authority\\ 
+    P. O. Box 2865\\ Dodoma\\ Tel: +255 026 2963854\\ \smallskip ceo@ppra.go.tz\\
+    \url{http://www.ppra.go.tz}} 
+
+\reportdate{June, 2022}
+
+\rightheadercontent{} 
+
+\usepackage[paper=A4]{typearea}
+\usepackage{color} 
+\usepackage{colortbl}
+\usepackage{longtable}
+
+\definecolor{Gray}{gray}{0.9}
+
+\begin{document}
+
+
+%	TITLE PAGE
+
+
+\thispagestyle{empty} 
+
+\begin{fullwidth} 
+	\vspace*{-0.075\textheight} 
+	
+	\hfill\includegraphics[width=3cm]{ppralogo.png} 
+
+	\vspace{0.15\textheight} 
+
+	\parbox{0.9\fulltextwidth}{\fontsize{50pt}{52pt}\selectfont\raggedright\textbf{\reporttitle}\par} 
+	
+	\vspace{0.03\textheight} 
+	
+	{\LARGE\textit{\textbf{\reportsubtitle}}\par} % Subtitle
+	
+	\vfill 
+	
+	{\Large\reportauthors\par} 
+	
+	\vfill\vfill\vfill 
+	
+	{\large\reportdate\par} 
+\end{fullwidth}
+
+\newpage
+
+
+%	DISCLAIMER/COPYRIGHT PAGE
+
+
+\thispagestyle{empty} 
+
+\begin{twothirdswidth} 
+	\footnotesize 
+	
+	\subsection*{Copyright}
+	
+	\textcopyright~2022 PPRA
+	
+	Copyright notice text goes here \ldots 
+	
+	
+	\vfill % Push the following down to the bottom of the page
+	
+	\subsubsection*{Contact}
+	
+	\scriptsize % Reduce font size further
+	
+	Contact: ceo@ppra.go.tz
+	
+\end{twothirdswidth}
+
+\newpage
+
+%	TABLE OF CONTENTS
+
+
+%\begin{twothirdswidth} 
+	\tableofcontents 
+%\end{twothirdswidth}
+
+\newpage
+
+\input{abbreviations}
+
+\newpage
+
+%	CHAPTERS
+%-------------------------------\
+
+%\begin{fullwidth} %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\chapter{INTRODUCTION}
+%---------------------
+
+\input{introduction}
+
+\chapter{AS-IS BUSINESS PROCESSES}
+%---------------------------------
+
+\section{Overview}
+\ldots
+
+\section{Process List}
+
+\begin{itemize}
+\item Preparaton of annual procurement plan.
+
+\item Procurement of goods and non-consultancy services through national and 
+international competitive tendering.
+
+\item Procurement of goods and non-consultancy services through restricted national
+and international shopping.
+
+\item Procurement of goods and non-consultancy services through single source.
+
+\item Procurement of goods non-consultancy services through minor value procurement.
+
+\end{itemize}
+
+
+\input{planning/planning}
+\input{tendering/tendering}
+\input{contract/contract}
+\input{regulatory/regulatory}
+
+\chapter{ISSUES AND RECOMMENDATIONS FOR IMPROVEMENT}
+\input{issues/planning}
+
+\chapter{TO-BE BUSINESS PROCESSES}
+
+
+%	 REFERENCES/BIBLIOGRAPHY
+%--------------------------------
+
+\newpage
+
+\addcontentsline{toc}{section}{Reference List} 
+
+%\begin{twothirdswidth} 
+	\printbibliography[title=Reference List] 
+%\end{twothirdswidth}
+
+
+%	APPENDICES
+%--------------------
+
+\newpage
+
+\section*{Appendices}
+
+\begin{appendices}
+
+\section{Sample Appendix}
+
+
+\end{appendices}
+
+%----------------------------------------------------------------------------------------
+%\end{fullwidth} %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\end{document}
